@@ -38,22 +38,22 @@ Total: **55,592** lines of code across **368** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,163 · **Forks**: 787 · **Open issues**: 2,961 · **Contributors**: 376
+- **Stars**: 11,164 · **Forks**: 787 · **Open issues**: 2,961 · **Contributors**: 376
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 1999 · **Open PRs**: 165 · **Closed issues**: 2195 · **Open issues**: 766 · **Commits**: 11177
+- **Releases**: 21 · **Merged PRs**: 1999 · **Open PRs**: 166 · **Closed issues**: 2195 · **Open issues**: 766 · **Commits**: 11177
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 3 | 5 | 2 | 6 | 10 |
-| last60d | 2026-10-03 | 0 | 9 | 7 | 3 | 9 | 27 |
-| 90d | 2026-09-03 | 0 | 17 | 7 | 5 | 14 | 58 |
-| last180d | 2026-06-05 | 0 | 34 | 15 | 7 | 19 | 117 |
-| 360d | 2025-12-07 | 2 | 75 | 23 | 30 | 29 | 250 |
-| last720d | 2024-12-12 | 3 | 124 | 38 | 75 | 72 | 519 |
+| 30d | 2026-11-04 | 0 | 3 | 6 | 2 | 6 | 10 |
+| last60d | 2026-10-05 | 0 | 9 | 8 | 3 | 9 | 27 |
+| 90d | 2026-09-05 | 0 | 17 | 8 | 5 | 14 | 58 |
+| last180d | 2026-06-07 | 0 | 34 | 15 | 7 | 19 | 117 |
+| 360d | 2025-12-09 | 2 | 75 | 24 | 30 | 29 | 250 |
+| last720d | 2024-12-14 | 3 | 124 | 39 | 75 | 71 | 519 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for kakoune lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:07:22Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:20:44Z._
