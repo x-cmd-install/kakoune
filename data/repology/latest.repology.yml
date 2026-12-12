@@ -1,116 +1,14 @@
-- repo: pardus_21
-  subrepo: main
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: kakoune
-  binnames:
-    - kakoune
-  visiblename: kakoune
-  version: 2020.01.16
-  origversion: 2020.01.16-3
-  status: outdated
-  maintainers:
-    - roam@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: kakoune
-  binnames:
-    - kakoune
-  visiblename: kakoune
-  version: 2024.05.18
-  origversion: 2024.05.18-2
-  status: outdated
-  maintainers:
-    - roam@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: kakoune
-  binnames:
-    - kakoune
-  visiblename: kakoune
-  version: 2024.05.18
-  origversion: 2024.05.18-2
-  status: outdated
-  maintainers:
-    - roam@debian.org
-  categories:
-    - misc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: kakoune
-  binnames:
-    - kakoune
-  visiblename: kakoune
-  version: 2024.05.18
-  origversion: 2024.05.18-2
-  status: outdated
-  maintainers:
-    - roam@debian.org
-  categories:
-    - editors
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: kakoune
-  binnames:
-    - kakoune
-  visiblename: kakoune
-  version: 2022.10.31
-  origversion: 2022.10.31-1
-  status: outdated
-  maintainers:
-    - roam@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: kakoune
-  binnames:
-    - kakoune
-  visiblename: kakoune
-  version: 2024.05.18
-  origversion: 2024.05.18-2
-  status: outdated
-  maintainers:
-    - roam@debian.org
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: kakoune
-  binnames:
-    - kakoune
+  binname: kakoune
   visiblename: kakoune
   version: 2026.05.21
   origversion: 2026.05.21-2
   status: newest
-  maintainers:
-    - gfaerny@gmail.com
-  categories:
-    - misc
-- repo: nix_stable_25_11
-  srcname: kakoune
-  visiblename: kakoune
-  version: 2025.06.03
-  origversion: null
-  status: outdated
-  summary: Vim inspired text editor
-  maintainers:
-    - philip.taron@gmail.com
+  summary: Multiple-selection, UNIX-flavored modal editor
   licenses:
-    - Public Domain
-- repo: nix_stable_25_05
-  srcname: kakoune
-  visiblename: kakoune
-  version: 2024.05.18
-  origversion: null
-  status: outdated
-  summary: Vim inspired text editor
-  maintainers:
-    - philip.taron@gmail.com
-  licenses:
-    - Public Domain
+    - custom:unlicense
 - repo: aerynos
   srcname: kakoune
   visiblename: kakoune
@@ -120,32 +18,6 @@
   summary: mawww's experiment for a better code editor
   licenses:
     - Unlicense
-- repo: alpine_3_17
-  subrepo: community
-  srcname: kakoune
-  binname: kakoune
-  visiblename: kakoune
-  version: 2022.10.31
-  origversion: 2022.10.31-r0
-  status: outdated
-  summary: Code editor heavily inspired by Vim, but with less keystrokes
-  maintainers:
-    - contact@stacyharper.net
-  licenses:
-    - Unlicense
-- repo: alpine_3_17
-  subrepo: community
-  srcname: kakoune
-  binname: kakoune-doc
-  visiblename: kakoune-doc
-  version: 2022.10.31
-  origversion: 2022.10.31-r0
-  status: outdated
-  summary: Code editor heavily inspired by Vim, but with less keystrokes (documentation)
-  maintainers:
-    - contact@stacyharper.net
-  licenses:
-    - Unlicense
 - repo: alpine_3_18
   subrepo: community
   srcname: kakoune
@@ -224,17 +96,6 @@
     - contact@willowbarraco.fr
   licenses:
     - Unlicense
-- repo: nix_stable_25_05
-  srcname: kakoune-unwrapped
-  visiblename: kakoune-unwrapped
-  version: 2024.05.18
-  origversion: null
-  status: outdated
-  summary: Vim inspired text editor
-  maintainers:
-    - philip.taron@gmail.com
-  licenses:
-    - Public Domain
 - repo: alpine_3_21
   subrepo: community
   srcname: kakoune
@@ -333,6 +194,32 @@
   visiblename: kakoune-doc
   version: 2026.05.21
   origversion: 2026.05.21-r1
+  status: newest
+  summary: Code editor heavily inspired by Vim, but with less keystrokes (documentation)
+  maintainers:
+    - contact@willowbarraco.fr
+  licenses:
+    - Unlicense
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kakoune
+  binname: kakoune
+  visiblename: kakoune
+  version: 2026.05.21
+  origversion: 2026.05.21-r2
+  status: newest
+  summary: Code editor heavily inspired by Vim, but with less keystrokes
+  maintainers:
+    - contact@willowbarraco.fr
+  licenses:
+    - Unlicense
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kakoune
+  binname: kakoune-doc
+  visiblename: kakoune-doc
+  version: 2026.05.21
+  origversion: 2026.05.21-r2
   status: newest
   summary: Code editor heavily inspired by Vim, but with less keystrokes (documentation)
   maintainers:
@@ -600,38 +487,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-editors
-- repo: fedora_39
-  subrepo: release
-  srcname: kakoune
-  binnames:
-    - kakoune
-    - kakoune-debuginfo
-    - kakoune-debugsource
-  visiblename: kakoune
-  version: 2023.07.29
-  origversion: 2023.07.29-1.fc39
-  status: legacy
-  summary: Code editor heavily inspired by Vim
-  licenses:
-    - Unlicense
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: kakoune
-  binnames:
-    - kakoune
-    - kakoune-debuginfo
-    - kakoune-debugsource
-  visiblename: kakoune
-  version: 2024.05.18
-  origversion: 2024.05.18-1.fc39
-  status: outdated
-  summary: Code editor heavily inspired by Vim
-  licenses:
-    - Unlicense
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: kakoune
@@ -721,20 +576,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: kakoune
-  binnames:
-    - kakoune
-  visiblename: kakoune
-  version: 2025.06.03
-  origversion: 2025.06.03-1.fc43
-  status: legacy
-  summary: Code editor heavily inspired by Vim
-  licenses:
-    - Unlicense
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: kakoune
   binnames:
@@ -744,6 +585,20 @@
   origversion: 2026.04.12-1.fc43
   status: outdated
   summary: mawww's experiment for a better code editor
+  licenses:
+    - Unlicense
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: kakoune
+  binnames:
+    - kakoune
+  visiblename: kakoune
+  version: 2025.06.03
+  origversion: 2025.06.03-1.fc43
+  status: legacy
+  summary: Code editor heavily inspired by Vim
   licenses:
     - Unlicense
   categories:
@@ -872,6 +727,17 @@
     - Unlicense
   categories:
     - app-editors
+- repo: nix_stable_24_05
+  srcname: kakoune
+  visiblename: kakoune
+  version: 2024.05.18
+  origversion: null
+  status: outdated
+  summary: A vim inspired text editor
+  maintainers:
+    - rahul@gopinath.org
+  licenses:
+    - Public Domain
 - repo: gentoo
   srcname: app-editors/kakoune
   visiblename: app-editors/kakoune
@@ -1073,6 +939,17 @@
     - Unlicense
   categories:
     - app-editors
+- repo: nix_unstable
+  srcname: kakoune-unwrapped
+  visiblename: kakoune-unwrapped
+  version: 2026.05.21
+  origversion: null
+  status: newest
+  summary: Vim inspired text editor
+  maintainers:
+    - philip.taron@gmail.com
+  licenses:
+    - Public Domain
 - repo: liguros_develop
   srcname: app-editors/kakoune
   visiblename: app-editors/kakoune
@@ -1123,28 +1000,6 @@
   summary: Multiple-selection, UNIX-flavored modal editor
   licenses:
     - custom:unlicense
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: kakoune
-  binname: kakoune
-  visiblename: kakoune
-  version: 2026.05.21
-  origversion: 2026.05.21-2
-  status: newest
-  summary: Multiple-selection, UNIX-flavored modal editor
-  licenses:
-    - custom:unlicense
-- repo: nix_stable_24_05
-  srcname: kakoune
-  visiblename: kakoune
-  version: 2024.05.18
-  origversion: null
-  status: outdated
-  summary: A vim inspired text editor
-  maintainers:
-    - rahul@gopinath.org
-  licenses:
-    - Public Domain
 - repo: nix_stable_24_05
   srcname: kakoune-unwrapped
   visiblename: kakoune-unwrapped
@@ -1171,6 +1026,39 @@
   srcname: kakoune-unwrapped
   visiblename: kakoune-unwrapped
   version: 2024.05.18
+  origversion: null
+  status: outdated
+  summary: Vim inspired text editor
+  maintainers:
+    - philip.taron@gmail.com
+  licenses:
+    - Public Domain
+- repo: nix_stable_25_05
+  srcname: kakoune
+  visiblename: kakoune
+  version: 2024.05.18
+  origversion: null
+  status: outdated
+  summary: Vim inspired text editor
+  maintainers:
+    - philip.taron@gmail.com
+  licenses:
+    - Public Domain
+- repo: nix_stable_25_05
+  srcname: kakoune-unwrapped
+  visiblename: kakoune-unwrapped
+  version: 2024.05.18
+  origversion: null
+  status: outdated
+  summary: Vim inspired text editor
+  maintainers:
+    - philip.taron@gmail.com
+  licenses:
+    - Public Domain
+- repo: nix_stable_25_11
+  srcname: kakoune
+  visiblename: kakoune
+  version: 2025.06.03
   origversion: null
   status: outdated
   summary: Vim inspired text editor
@@ -1200,7 +1088,7 @@
     - philip.taron@gmail.com
   licenses:
     - Public Domain
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: kakoune-unwrapped
   visiblename: kakoune-unwrapped
   version: 2026.05.21
@@ -1271,17 +1159,45 @@
   origversion: 2026.05.21-1
   status: newest
   summary: mawww's experiment for a better code editor
-- repo: parabola
-  subrepo: extra
+- repo: pardus_21
+  subrepo: main
   srcname: kakoune
-  binname: kakoune
+  binnames:
+    - kakoune
   visiblename: kakoune
-  version: 2026.05.21
-  origversion: 2026.05.21-2
-  status: newest
-  summary: Multiple-selection, UNIX-flavored modal editor
-  licenses:
-    - custom:unlicense
+  version: 2020.01.16
+  origversion: 2020.01.16-3
+  status: outdated
+  maintainers:
+    - roam@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: kakoune
+  binnames:
+    - kakoune
+  visiblename: kakoune
+  version: 2024.05.18
+  origversion: 2024.05.18-2
+  status: outdated
+  maintainers:
+    - roam@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: kakoune
+  binnames:
+    - kakoune
+  visiblename: kakoune
+  version: 2024.05.18
+  origversion: 2024.05.18-2
+  status: outdated
+  maintainers:
+    - roam@debian.org
+  categories:
+    - misc
 - repo: pkgsrc_2026_2
   srcname: editors/kakoune
   binname: kakoune
@@ -1331,6 +1247,58 @@
     - roam@debian.org
   categories:
     - editors
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: kakoune
+  binnames:
+    - kakoune
+  visiblename: kakoune
+  version: 2024.05.18
+  origversion: 2024.05.18-2
+  status: outdated
+  maintainers:
+    - roam@debian.org
+  categories:
+    - editors
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: kakoune
+  binnames:
+    - kakoune
+  visiblename: kakoune
+  version: 2022.10.31
+  origversion: 2022.10.31-1
+  status: outdated
+  maintainers:
+    - roam@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: kakoune
+  binnames:
+    - kakoune
+  visiblename: kakoune
+  version: 2024.05.18
+  origversion: 2024.05.18-2
+  status: outdated
+  maintainers:
+    - roam@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: kakoune
+  binnames:
+    - kakoune
+  visiblename: kakoune
+  version: 2026.05.21
+  origversion: 2026.05.21-2
+  status: newest
+  maintainers:
+    - gfaerny@gmail.com
+  categories:
+    - misc
 - repo: ravenports
   srcname: kakoune
   binname: kakoune
