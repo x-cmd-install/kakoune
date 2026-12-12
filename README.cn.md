@@ -38,7 +38,7 @@ x install kakoune
 
 ## 流行度
 
-- **Star**: 11,174 · **Fork**: 788 · **开放 issue**: 2,963 · **贡献者**: 375
+- **Star**: 11,176 · **Fork**: 788 · **开放 issue**: 2,963 · **贡献者**: 375
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install kakoune
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 3 | 8 | 1 | 8 | 10 |
-| last60d | 2026-10-12 | 0 | 5 | 9 | 3 | 10 | 20 |
-| 90d | 2026-09-12 | 0 | 17 | 10 | 4 | 15 | 52 |
-| last180d | 2026-06-14 | 0 | 32 | 15 | 7 | 21 | 111 |
-| 360d | 2025-12-16 | 2 | 74 | 25 | 30 | 31 | 247 |
-| last720d | 2024-12-21 | 3 | 123 | 41 | 74 | 73 | 517 |
+| 30d | 2026-11-12 | 0 | 3 | 8 | 1 | 8 | 10 |
+| last60d | 2026-10-13 | 0 | 4 | 9 | 3 | 10 | 20 |
+| 90d | 2026-09-13 | 0 | 17 | 10 | 4 | 15 | 52 |
+| last180d | 2026-06-15 | 0 | 32 | 15 | 7 | 21 | 111 |
+| 360d | 2025-12-17 | 2 | 74 | 25 | 30 | 31 | 247 |
+| last720d | 2024-12-22 | 3 | 123 | 41 | 73 | 73 | 517 |
 
 ## Release 资产
 
@@ -61,6 +61,25 @@ x install kakoune
 |------|-----:|----------|
 | [kakoune-2026.05.21.tar.bz2](https://github.com/mawww/kakoune/releases/download/v2026.05.21/kakoune-2026.05.21.tar.bz2) | 624.8 KiB | `other` |
 | [kakoune-v2026.05.21-linux.tar.bz2](https://github.com/mawww/kakoune/releases/download/v2026.05.21/kakoune-v2026.05.21-linux.tar.bz2) | 1.5 MiB | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kakoune) 上共有 **125** 个发行版报告此项目。**47** 个 ✅ 已是最新上游版本，**58** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2026.05.21` | ✅ latest |
+| Debian 14 | `2026.05.21` | ✅ latest |
+| Debian 13 | `2024.05.18` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2024.05.18` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2022.10.31` | ⚠️ outdated |
+| Arch | `2026.05.21` | ✅ latest |
+| Homebrew | `2026.05.21` | ✅ latest |
+| Fedora rawhide | `2026.04.12` | ⚠️ outdated |
+| Nix unstable | `2026.05.21` | ✅ latest |
+| Void | `2026.05.21` | ✅ latest |
+| Alpine edge | `2026.05.21` | ✅ latest |
+| openSUSE Tumbleweed | `2026.05.21` | ✅ latest |
 
 ## 改进这些数据
 
@@ -71,4 +90,4 @@ kakoune 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T17:07:06Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T16:14:47Z._
