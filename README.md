@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,184 · **Forks**: 789 · **Open issues**: 2,963 · **Contributors**: 375
+- **Stars**: 11,183 · **Forks**: 789 · **Open issues**: 2,963 · **Contributors**: 375
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 2 | 11 | 1 | 8 | 7 |
-| last60d | 2026-10-18 | 0 | 4 | 12 | 3 | 9 | 18 |
-| 90d | 2026-09-18 | 0 | 15 | 13 | 4 | 14 | 44 |
-| last180d | 2026-06-20 | 0 | 32 | 17 | 7 | 21 | 106 |
-| 360d | 2025-12-22 | 2 | 74 | 26 | 28 | 30 | 243 |
-| last720d | 2024-12-27 | 3 | 121 | 43 | 73 | 73 | 511 |
+| 30d | 2026-11-18 | 0 | 2 | 11 | 1 | 8 | 7 |
+| last60d | 2026-10-19 | 0 | 4 | 12 | 3 | 9 | 18 |
+| 90d | 2026-09-19 | 0 | 14 | 13 | 4 | 14 | 44 |
+| last180d | 2026-06-21 | 0 | 32 | 17 | 7 | 21 | 106 |
+| 360d | 2025-12-23 | 2 | 74 | 26 | 28 | 30 | 243 |
+| last720d | 2024-12-28 | 3 | 121 | 43 | 73 | 73 | 510 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for kakoune lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T11:01:38Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:25:08Z._
