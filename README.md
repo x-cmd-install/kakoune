@@ -14,13 +14,13 @@ x install kakoune
 
 ## Code insight
 
-Total: **55,622** lines of code across **368** files in the top 5 languages.
+Total: **55,630** lines of code across **368** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 24,515 | 200 | 3,078 | 58 |
+| Cpp | 24,518 | 200 | 3,078 | 58 |
 | KakouneScript | 16,144 | 2,492 | 2,715 | 193 |
-| CppHeader | 8,783 | 182 | 2,161 | 86 |
+| CppHeader | 8,788 | 182 | 2,162 | 86 |
 | AsciiDoc | 4,790 | 0 | 1,790 | 29 |
 | Python | 388 | 52 | 106 | 2 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2026.05.21` (2026-05-21)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-26
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 11,195 · **Forks**: 789 · **Open issues**: 2,966 · **Contributors**: 379
+- **Stars**: 11,198 · **Forks**: 788 · **Open issues**: 2,966 · **Contributors**: 379
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 2005 · **Open PRs**: 165 · **Closed issues**: 2199 · **Open issues**: 767 · **Commits**: 11190
+- **Releases**: 21 · **Merged PRs**: 2005 · **Open PRs**: 165 · **Closed issues**: 2200 · **Open issues**: 766 · **Commits**: 11193
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 6 | 6 | 3 | 2 | 15 |
-| last60d | 2026-10-27 | 0 | 9 | 6 | 7 | 5 | 28 |
-| 90d | 2026-09-27 | 0 | 19 | 8 | 7 | 10 | 57 |
-| last180d | 2026-06-29 | 0 | 38 | 12 | 11 | 18 | 120 |
-| 360d | 2025-12-31 | 2 | 80 | 21 | 30 | 27 | 255 |
-| last720d | 2025-01-05 | 3 | 126 | 38 | 77 | 70 | 520 |
+| 30d | 2026-11-27 | 0 | 5 | 5 | 2 | 2 | 15 |
+| last60d | 2026-10-28 | 0 | 9 | 6 | 7 | 5 | 27 |
+| 90d | 2026-09-28 | 0 | 18 | 8 | 8 | 9 | 45 |
+| last180d | 2026-06-30 | 0 | 38 | 12 | 12 | 16 | 123 |
+| 360d | 2026-01-01 | 2 | 80 | 21 | 31 | 26 | 256 |
+| last720d | 2025-01-06 | 3 | 126 | 38 | 78 | 68 | 523 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for kakoune lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:51:57Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:51:02Z._
