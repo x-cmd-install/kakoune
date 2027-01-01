@@ -26,12 +26,12 @@ Total: **55,735** lines of code across **369** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.9 / 10**
+Overall score: **4 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,199 · **Forks**: 789 · **Open issues**: 2,966 · **Contributors**: 379
+- **Stars**: 11,200 · **Forks**: 791 · **Open issues**: 2,966 · **Contributors**: 379
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 2008 · **Open PRs**: 163 · **Closed issues**: 2202 · **Open issues**: 764 · **Commits**: 11202
+- **Releases**: 21 · **Merged PRs**: 2008 · **Open PRs**: 164 · **Closed issues**: 2202 · **Open issues**: 764 · **Commits**: 11202
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 7 | 2 | 2 | 1 | 23 |
-| last60d | 2026-11-01 | 0 | 11 | 5 | 8 | 3 | 35 |
-| 90d | 2026-10-02 | 0 | 17 | 7 | 10 | 6 | 53 |
-| last180d | 2026-07-04 | 0 | 40 | 10 | 14 | 14 | 131 |
-| 360d | 2026-01-05 | 2 | 83 | 18 | 31 | 23 | 265 |
-| last720d | 2025-01-10 | 3 | 129 | 36 | 80 | 66 | 532 |
+| 30d | 2026-12-02 | 0 | 6 | 3 | 2 | 1 | 23 |
+| last60d | 2026-11-02 | 0 | 11 | 6 | 8 | 3 | 35 |
+| 90d | 2026-10-03 | 0 | 17 | 8 | 10 | 5 | 53 |
+| last180d | 2026-07-05 | 0 | 40 | 11 | 14 | 14 | 131 |
+| 360d | 2026-01-06 | 2 | 83 | 19 | 30 | 23 | 265 |
+| last720d | 2025-01-11 | 3 | 129 | 37 | 80 | 66 | 532 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for kakoune lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:24:32Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:00:39Z._

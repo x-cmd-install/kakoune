@@ -26,12 +26,12 @@ x install kakoune
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.9 / 10**
+总评分: **4 / 10**
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
@@ -48,22 +48,22 @@ x install kakoune
 
 ## 流行度
 
-- **Star**: 11,199 · **Fork**: 789 · **开放 issue**: 2,966 · **贡献者**: 379
+- **Star**: 11,200 · **Fork**: 791 · **开放 issue**: 2,966 · **贡献者**: 379
 
 ## 累计统计
 
-- **发布数**: 21 · **已合并 PR**: 2008 · **开放 PR**: 163 · **已关闭 issue**: 2202 · **开放 issue**: 764 · **提交数**: 11202
+- **发布数**: 21 · **已合并 PR**: 2008 · **开放 PR**: 164 · **已关闭 issue**: 2202 · **开放 issue**: 764 · **提交数**: 11202
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 7 | 2 | 2 | 1 | 23 |
-| last60d | 2026-11-01 | 0 | 11 | 5 | 8 | 3 | 35 |
-| 90d | 2026-10-02 | 0 | 17 | 7 | 10 | 6 | 53 |
-| last180d | 2026-07-04 | 0 | 40 | 10 | 14 | 14 | 131 |
-| 360d | 2026-01-05 | 2 | 83 | 18 | 31 | 23 | 265 |
-| last720d | 2025-01-10 | 3 | 129 | 36 | 80 | 66 | 532 |
+| 30d | 2026-12-02 | 0 | 6 | 3 | 2 | 1 | 23 |
+| last60d | 2026-11-02 | 0 | 11 | 6 | 8 | 3 | 35 |
+| 90d | 2026-10-03 | 0 | 17 | 8 | 10 | 5 | 53 |
+| last180d | 2026-07-05 | 0 | 40 | 11 | 14 | 14 | 131 |
+| 360d | 2026-01-06 | 2 | 83 | 19 | 30 | 23 | 265 |
+| last720d | 2025-01-11 | 3 | 129 | 37 | 80 | 66 | 532 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ kakoune 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:24:33Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T08:00:40Z._
